@@ -1,0 +1,10 @@
+- [ ] Add any new packages to Nav2's metapackage
+- [ ] Ensure release of `nav2_minimal_turtlebot_sim` is working properly
+- [ ] Create new migration guide page for new distribution
+- [ ] Update mergify bot for new branch backport
+- [ ] Create new branch for new distribution
+- [ ] Update version numbers in `main` and backport to release branch to keep in sync for new `1.x.x` naming schema. Make sure new packages conform.
+- [ ] Run bloom with SLAM Toolbox due to `nav2_map_server` interdependency
+- [ ] Check CI build jobs for dependency issues
+- [ ] Update readme table for builds, including new packages introduced
+- [ ] Make release announcement highlighting major new features
