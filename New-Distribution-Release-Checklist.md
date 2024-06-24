@@ -7,5 +7,6 @@
 - [ ] Update version numbers in `main` and backport to release branch to keep in sync for new `1.x.x` naming schema. Make sure new packages conform.
 - [ ] Run bloom with SLAM Toolbox due to `nav2_map_server` interdependency
 - [ ] Check CI build jobs for dependency issues
+- [ ] Update CI to work on distribution branch
 - [ ] Update readme table for builds, including new packages introduced
 - [ ] Make release announcement highlighting major new features
