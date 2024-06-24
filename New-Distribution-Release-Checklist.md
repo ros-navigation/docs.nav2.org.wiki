@@ -1,5 +1,6 @@
 - [ ] Add any new packages to Nav2's metapackage
 - [ ] Ensure release of `nav2_minimal_turtlebot_sim` is working properly
+- [ ] Test in a docker container: build without warnings, the full system functional, `nav2_system_tests` turn over
 - [ ] Create new migration guide page for new distribution
 - [ ] Update mergify bot for new branch backport
 - [ ] Create new branch for new distribution
